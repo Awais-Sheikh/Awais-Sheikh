@@ -1,12 +1,35 @@
-- 👋 Hi, I’m @Awais-Sheikh
-- 👀 I’m interested in mobile app development
-- 🌱 I’m currently working on mobile and desktop development
-- 👀 I’m also providing free Online Skills Developement Courses
-- 👀 Visit my Website and Registered yourself for Free Courses with Certificates **www.opportunitiescircles.org**
-- 💞️ I’m looking to collaborate on innovative app projects that push boundaries and enhance user experiences through cutting-edge technology
-- 📫 You can reach me via Email: iamawaisheikh@gmail.com  || Facebook: https://www.facebook.com/profile.php?id=61551500752661
+# Awais Sheikh
 
-<!---
-Awais-Sheikh/Awais-Sheikh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Software Developer | AI & Robotics Researcher (Aspiring)**
+Based in Pakistan · Seeking Master's admission in Artificial Intelligence / Robotics
+
+## About
+I am an IT graduate with a strong interest in intelligent robotics, computer vision, and human-aware autonomous navigation. My BS thesis focused on a multi-sensor fusion based autonomous fire detection and suppression robot. I am currently working as a Software Developer and preparing for graduate research in AI and robotics.
+
+## Research Interests
+- Robot navigation and human-aware navigation
+- Vision-Language Models (VLMs) for robotics
+- Computer vision and multi-sensor fusion
+- Human-Robot Interaction (HRI)
+
+## Selected Projects
+- **Multi-Sensor Fusion Based Autonomous Fire Detection and Suppression Robot** (BS Thesis, 2026)
+- **RAVEN-HA**: Reliability-aware VLM-guided human-aware robot navigation, simulated in CoppeliaSim *(in progress)*
+- More projects: see my pinned repositories below
+
+## Publications
+- Co-author, *Cell Biochemistry and Biophysics* (2025)
+- Co-author, *Urolithiasis* (2025)
+- Review articles in preparation: Computer Vision, ML/DL, VLMs, Robot Navigation, HRI, LLMs
+
+## Experience
+- **Software Developer**, IT Genesis, Multan (Apr 2026 - Present)
+- **Web Development Instructor**, Govt. Associate College of Commerce, Muzaffargarh
+
+## Skills
+Python · Web Development · CoppeliaSim · Computer Vision · Machine Learning
+
+## Contact
+- Email: iamawaisheikh@gmail.com
+- LinkedIn: (apna link yahan lagayein)
+- Website: [stdadd.com](https://www.stdadd.com)
