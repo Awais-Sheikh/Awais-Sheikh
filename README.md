@@ -21,9 +21,10 @@ research: Research Assistant
 location: Pakistan
 goal: Master's in AI / Robotics
 interests:
-  - Artificial Intelligence
-  - Intelligent Robotics
-  - Multi-Sensor Fusion
+  - Robot Navigation
+  - Vision-Language Models
+  - Computer Vision
+  - Multi-Sensor Fusion 
 ```
 
 ---
