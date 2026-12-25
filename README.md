@@ -16,7 +16,7 @@
 
 ```yaml
 name: Awais Sheikh
-role: QA Analyst & Software Developer @ IT Genesis
+role: Software Developer (incl. QA testing) 
 research: Research Assistant
 location: Pakistan
 goal: Master's in AI / Robotics
